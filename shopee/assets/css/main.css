@@ -1,3 +1,14 @@
+* {
+  box-sizing: border-box;
+}
+body,
+html {
+  margin: 0;
+  padding: 0;
+}
+.app {
+  overflow: hidden;
+}
 /* header navbar */
 .header {
   width: 100%;
@@ -654,12 +665,12 @@
 .header__search-history {
   position: absolute;
   top: calc(100% + 2px);
-  left: -8px;
+  left: 0;
   width: calc(100% - 8px);
   background-color: var(--white-color);
   border-radius: 2px;
   box-shadow: 0 0 5px #afafaf;
-  z-index: 2;
+  z-index: 20;
   overflow: hidden;
   display: none;
 }
