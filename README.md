@@ -45,3 +45,17 @@ shopee/
         ├── avata_img/          # User profile avatar
         ├── cart_img/           # Empty cart illustration
         └── notify_img/         # Notification thumbnails
+
+```
+
+## 🚀 How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/VietPhamvpq/Self-study_Project_HTML.git
+   ```
+2. Navigate to the project folder and open `shopee/index.html` in any modern web browser (or launch with the **Live Server** extension in VS Code).
+
+## 👨‍💻 Author
+
+**Pham Quoc Viet** — [GitHub](https://github.com/VietPhamvpq) · [vietphamq251206@gmail.com](mailto:vietphamq251206@gmail.com)
